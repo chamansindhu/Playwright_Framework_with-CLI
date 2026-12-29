@@ -1,0 +1,5 @@
+testCaseId,scenario,email,password,expectedResult
+TC_LOGIN_001,Valid Login,validuser@example.com,DemoPassword123,success
+TC_LOGIN_002,Invalid Password,validuser@example.com,WrongPassword123,failure
+TC_LOGIN_003,Invalid Email,invaliduser@example.com,DemoPassword123,failure
+TC_LOGIN_004,Empty Credentials,,,failure

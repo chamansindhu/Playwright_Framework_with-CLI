@@ -1,0 +1,30 @@
+[
+  {
+    "testCaseId": "TC_LOGIN_001",
+    "scenario": "Valid Login",
+    "email": "validuser@example.com",
+    "password": "DemoPassword123",
+    "expectedResult": "success"
+  },
+  {
+    "testCaseId": "TC_LOGIN_002",
+    "scenario": "Invalid Password",
+    "email": "validuser@example.com",
+    "password": "WrongPassword123",
+    "expectedResult": "failure"
+  },
+  {
+    "testCaseId": "TC_LOGIN_003",
+    "scenario": "Invalid Email",
+    "email": "invaliduser@example.com",
+    "password": "DemoPassword123",
+    "expectedResult": "failure"
+  },
+  {
+    "testCaseId": "TC_LOGIN_004",
+    "scenario": "Empty Credentials",
+    "email": "",
+    "password": "",
+    "expectedResult": "failure"
+  }
+]
